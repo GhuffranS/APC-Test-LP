@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-gold: #f9c349;
+  --brand-navy: #003388;
+  --surface: #f9fbff;
+  --surface-deep: #031a4d;
+  --text-main: #0d1b34;
+  --text-soft: #4f5e79;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at 10% 8%, rgba(249, 195, 73, 0.12), transparent 40%),
+    radial-gradient(circle at 100% 0%, rgba(0, 51, 136, 0.14), transparent 32%),
+    var(--surface);
+  min-height: 100vh;
+}
+
+.display-heading {
+  letter-spacing: -0.03em;
+}
+
+.section-shell {
+  @apply relative mx-auto w-full max-w-7xl px-5 md:px-8 lg:px-12;
+}
+
+.glass {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.45));
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.deep-panel {
+  background:
+    radial-gradient(circle at 10% 5%, rgba(249, 195, 73, 0.3), transparent 33%),
+    radial-gradient(circle at 92% 8%, rgba(132, 168, 255, 0.3), transparent 30%),
+    linear-gradient(160deg, #09205b 0%, #031436 70%);
+}
+
+.grain-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.12;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.7'/%3E%3C/svg%3E");
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold focus-visible:ring-offset-2 focus-visible:ring-offset-white;
+}
