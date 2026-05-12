@@ -23,7 +23,9 @@ export function Testimonials() {
               transition={{ duration: 0.35, delay: i * 0.06, ease: [0.22, 1, 0.36, 1] }}
               className="glass rounded-3xl p-6 shadow-glass-soft"
             >
-              <blockquote className="text-sm leading-8 text-brand-slate">"{item.quote}"</blockquote>
+              <blockquote className="text-sm leading-8 text-brand-slate">
+                &ldquo;{item.quote}&rdquo;
+              </blockquote>
               <figcaption className="mt-5 border-t border-slate-200 pt-3">
                 <p className="font-semibold text-brand-ink">{item.name}</p>
                 <p className="text-xs tracking-wide text-brand-slate">{item.area}</p>
