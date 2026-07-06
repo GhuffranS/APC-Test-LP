@@ -1,13 +1,7 @@
-.next
-node_modules
-out
-dist
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-.env
-.env.local
-.env.*.local
-*.tsbuildinfo
-temporary screenshots
+/node_modules
+/.next
+/out
+/build
+.DS_Store
+*.pem
+.env*
